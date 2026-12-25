@@ -1,0 +1,4 @@
+Explosion animations by Jetrel (CC0 1.0)
+Source: https://opengameart.org/content/explosion-animations
+Original: https://opengameart.org/sites/default/files/explosion3.png
+Derived frames: grid cropped; flat olive backdrop keyed transparent.

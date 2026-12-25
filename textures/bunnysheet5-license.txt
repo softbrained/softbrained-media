@@ -1,0 +1,4 @@
+Bunny Rabbit LPC style for PixelFarm by Stephen "Redshrike" Challener, commissioned by Tebruno99 and hosted by OpenGameArt.org. CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Original: https://opengameart.org/content/bunny-rabbit-lpc-style-for-pixelfarm
+PixelFarm: https://bitbucket.org/tebruno99/pixelfarm
+Used unmodified; frames are displayed from the sprite sheet and positioned by code.

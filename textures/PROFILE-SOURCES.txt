@@ -1,0 +1,4 @@
+Profile images (public profile images from the three linked SoundCloud profiles, retrieved 2026-12-23):
+profile-cerb-molle.jpg: https://soundcloud.com/cerb-molle — https://i1.sndcdn.com/avatars-pot2ykh4vuK2cQ4x-7433lA-t500x500.jpg
+profile-isolate611.jpg: https://soundcloud.com/isolate611 — https://i1.sndcdn.com/avatars-EjkDYO6gsY0igqn9-BvZ4mA-t500x500.jpg
+profile-schizo611.jpg: https://soundcloud.com/schizo611 — https://i1.sndcdn.com/avatars-2G9aLSBoZljhNcVy-hhcjkQ-t500x500.jpg
